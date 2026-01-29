@@ -1,0 +1,2442 @@
+{
+  "sugar_analysis": {
+    "by_country": [
+      {
+        "primary_country": "Ireland",
+        "avg_sugar": 27.87,
+        "std_sugar": 22.27,
+        "sugar_samples": 9,
+        "min_sugar": 3.6,
+        "max_sugar": 56.3,
+        "total_products": 9
+      },
+      {
+        "primary_country": "Us",
+        "avg_sugar": 30.13,
+        "std_sugar": 13.96,
+        "sugar_samples": 5,
+        "min_sugar": 14.2,
+        "max_sugar": 45.45,
+        "total_products": 5
+      },
+      {
+        "primary_country": "Spain",
+        "avg_sugar": 37.65,
+        "std_sugar": 28.89,
+        "sugar_samples": 6,
+        "min_sugar": 0.0,
+        "max_sugar": 56.3,
+        "total_products": 6
+      },
+      {
+        "primary_country": "De",
+        "avg_sugar": 39.77,
+        "std_sugar": 12.38,
+        "sugar_samples": 3,
+        "min_sugar": 29.0,
+        "max_sugar": 53.3,
+        "total_products": 3
+      },
+      {
+        "primary_country": "France",
+        "avg_sugar": 41.99,
+        "std_sugar": 18.65,
+        "sugar_samples": 166,
+        "min_sugar": 0.0,
+        "max_sugar": 91.0,
+        "total_products": 166
+      },
+      {
+        "primary_country": "Canada",
+        "avg_sugar": 42.98,
+        "std_sugar": 21.14,
+        "sugar_samples": 11,
+        "min_sugar": 0.02,
+        "max_sugar": 58.0,
+        "total_products": 11
+      },
+      {
+        "primary_country": "Italy",
+        "avg_sugar": 44.69,
+        "std_sugar": 19.73,
+        "sugar_samples": 31,
+        "min_sugar": 0.0,
+        "max_sugar": 57.5,
+        "total_products": 31
+      },
+      {
+        "primary_country": "Australia",
+        "avg_sugar": 45.86,
+        "std_sugar": 17.18,
+        "sugar_samples": 10,
+        "min_sugar": 8.4,
+        "max_sugar": 57.3,
+        "total_products": 10
+      },
+      {
+        "primary_country": "United Kingdom",
+        "avg_sugar": 49.89,
+        "std_sugar": 14.06,
+        "sugar_samples": 17,
+        "min_sugar": 7.8,
+        "max_sugar": 56.3,
+        "total_products": 17
+      },
+      {
+        "primary_country": "États-Unis",
+        "avg_sugar": 52.57,
+        "std_sugar": 7.25,
+        "sugar_samples": 3,
+        "min_sugar": 44.2,
+        "max_sugar": 56.76,
+        "total_products": 3
+      },
+      {
+        "primary_country": "En:Ca",
+        "avg_sugar": 52.92,
+        "std_sugar": 12.94,
+        "sugar_samples": 8,
+        "min_sugar": 21.0,
+        "max_sugar": 57.89,
+        "total_products": 8
+      },
+      {
+        "primary_country": "Germany",
+        "avg_sugar": 55.36,
+        "std_sugar": 2.95,
+        "sugar_samples": 12,
+        "min_sugar": 46.0,
+        "max_sugar": 56.3,
+        "total_products": 12
+      },
+      {
+        "primary_country": "Austria",
+        "avg_sugar": 56.22,
+        "std_sugar": 0.15,
+        "sugar_samples": 4,
+        "min_sugar": 56.0,
+        "max_sugar": 56.3,
+        "total_products": 4
+      },
+      {
+        "primary_country": "Francia",
+        "avg_sugar": 56.3,
+        "std_sugar": 0.0,
+        "sugar_samples": 4,
+        "min_sugar": 56.3,
+        "max_sugar": 56.3,
+        "total_products": 4
+      },
+      {
+        "primary_country": "Frankreich",
+        "avg_sugar": 56.43,
+        "std_sugar": 0.23,
+        "sugar_samples": 3,
+        "min_sugar": 56.3,
+        "max_sugar": 56.7,
+        "total_products": 3
+      },
+      {
+        "primary_country": "Belgique",
+        "avg_sugar": 56.44,
+        "std_sugar": 0.22,
+        "sugar_samples": 13,
+        "min_sugar": 56.3,
+        "max_sugar": 56.8,
+        "total_products": 13
+      },
+      {
+        "primary_country": "Suisse",
+        "avg_sugar": 56.53,
+        "std_sugar": 0.46,
+        "sugar_samples": 3,
+        "min_sugar": 56.0,
+        "max_sugar": 56.8,
+        "total_products": 3
+      },
+      {
+        "primary_country": "United States",
+        "avg_sugar": 57.54,
+        "std_sugar": 15.13,
+        "sugar_samples": 69,
+        "min_sugar": 5.41,
+        "max_sugar": 130.0,
+        "total_products": 69
+      }
+    ],
+    "jitter_plot": [
+      {
+        "country": "Ireland",
+        "sugar": 6.2,
+        "product_name": "Broad spicy  hot noodle",
+        "code": "6926410333214",
+        "created_date": "2022-09-16 07:15:26",
+        "brands": "A’kuan when you can make yourself a Nutella sandwich"
+      },
+      {
+        "country": "Ireland",
+        "sugar": 16.0,
+        "product_name": "Galette des rois leclerc nutella",
+        "code": "0200474032471",
+        "created_date": "2025-01-06 20:57:47",
+        "brands": null
+      },
+      {
+        "country": "Ireland",
+        "sugar": 55.0,
+        "product_name": "Nutella",
+        "code": "6890020397600",
+        "created_date": "2024-12-23 17:05:40",
+        "brands": null
+      },
+      {
+        "country": "Ireland",
+        "sugar": 8.399999618530273,
+        "product_name": "Nutella",
+        "code": "14800016",
+        "created_date": "2024-10-03 10:52:12",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Ireland",
+        "sugar": 22.0,
+        "product_name": "Danish Nutella",
+        "code": "0222492804991",
+        "created_date": "2024-03-15 05:01:26",
+        "brands": "Metro"
+      },
+      {
+        "country": "Ireland",
+        "sugar": 3.6,
+        "product_name": "Whey choco nutella",
+        "code": "0660989069360",
+        "created_date": "2022-12-04 00:51:07",
+        "brands": "Superfétatoire Nutrition"
+      },
+      {
+        "country": "Ireland",
+        "sugar": 56.29999923706055,
+        "product_name": "Nutella",
+        "code": "14211676",
+        "created_date": "2023-09-06 12:42:14",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Ireland",
+        "sugar": 27.0,
+        "product_name": "Glace nutella corse",
+        "code": "9793525220039",
+        "created_date": "2022-06-01 22:59:20",
+        "brands": "Corsica gelateria"
+      },
+      {
+        "country": "Ireland",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "88475165",
+        "created_date": "2021-04-25 11:29:27",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Us",
+        "sugar": 29.0,
+        "product_name": "Glace nutella",
+        "code": "0040540445183",
+        "created_date": "2024-09-05 17:50:04",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "Us",
+        "sugar": 14.199999809265137,
+        "product_name": "Glace Nutella",
+        "code": "10072819",
+        "created_date": "2024-08-22 17:53:28",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Us",
+        "sugar": 19.0,
+        "product_name": "Beignet nutella",
+        "code": "0260825013122",
+        "created_date": "2021-06-12 16:28:42",
+        "brands": null
+      },
+      {
+        "country": "Us",
+        "sugar": 45.45454545454546,
+        "product_name": "Be-ready",
+        "code": "0040020002035",
+        "created_date": "2023-01-18 01:36:28",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Us",
+        "sugar": 43.0,
+        "product_name": "Roule Nutella",
+        "code": "0202228026248",
+        "created_date": "2022-01-21 14:49:53",
+        "brands": "Carrefour"
+      },
+      {
+        "country": "Spain",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "17722278",
+        "created_date": "2022-10-15 15:20:53",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "Spain",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "80054665",
+        "created_date": "2023-01-31 20:05:39",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "Spain",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "88520575",
+        "created_date": "2020-03-05 03:26:40",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "Spain",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "8480017793195",
+        "created_date": "2020-07-23 18:29:19",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "Spain",
+        "sugar": 0.7,
+        "product_name": "Harina de avena sabor nutella",
+        "code": "8435041065268",
+        "created_date": "2019-10-25 14:21:42",
+        "brands": "Mega Plus Sport Nutrition"
+      },
+      {
+        "country": "Spain",
+        "sugar": 0.0,
+        "product_name": "Harina de avena sabor a nutella",
+        "code": "5600499551813",
+        "created_date": "2020-04-08 23:19:03",
+        "brands": "Prozis"
+      },
+      {
+        "country": "De",
+        "sugar": 37.0,
+        "product_name": "Nutella",
+        "code": "4305615990583",
+        "created_date": "2023-12-19 03:34:11",
+        "brands": null
+      },
+      {
+        "country": "De",
+        "sugar": 29.0,
+        "product_name": "Eis",
+        "code": "00468832",
+        "created_date": "2024-10-09 21:04:36",
+        "brands": "Nutella eis"
+      },
+      {
+        "country": "De",
+        "sugar": 53.3,
+        "product_name": "Nutella",
+        "code": "4000702111222",
+        "created_date": "2021-06-09 11:42:55",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "3017624010701",
+        "created_date": "2020-10-14 01:03:21",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "France",
+        "sugar": 9.0,
+        "product_name": "nutella",
+        "code": "0015070422003",
+        "created_date": "2021-02-18 20:39:39",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 47.1,
+        "product_name": "Nutella",
+        "code": "2072016005667",
+        "created_date": "2026-01-14 23:32:10",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 22.0,
+        "product_name": "Crêpes Nutella",
+        "code": "0203097031494",
+        "created_date": "2026-01-08 21:33:52",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 53.3,
+        "product_name": "Nutella",
+        "code": "80051671",
+        "created_date": "2018-02-08 20:13:57",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella pâte à tartiner aux noisettes et au cacao",
+        "code": "3017620420702",
+        "created_date": "2018-03-07 17:30:45",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 25.0,
+        "product_name": "Tiramisu nutella",
+        "code": "3770014086006",
+        "created_date": "2022-02-20 20:10:15",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "NUTELLA HELLO WORLD PETITS POTS",
+        "code": "8000500276143",
+        "created_date": "2018-10-07 20:12:08",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.8,
+        "product_name": "Nutella Hazelnut Spread With Cocoa",
+        "code": "80177128",
+        "created_date": "2013-04-13 17:03:31",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 25.0,
+        "product_name": "Tiramisu Nutella",
+        "code": "10783788",
+        "created_date": "2025-11-24 16:55:21",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "80177425",
+        "created_date": "2015-04-10 01:45:58",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella pate a tartiner noisettes-cacao barquette 15 gr",
+        "code": "80751151",
+        "created_date": "2015-09-29 15:41:33",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "8000500278802",
+        "created_date": "2017-11-16 00:22:56",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 27.5,
+        "product_name": "Glace avec Nutella",
+        "code": "8719638276559",
+        "created_date": "2023-06-03 20:36:46",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 56.29999923706055,
+        "product_name": "Nutella",
+        "code": "0012970425035",
+        "created_date": "2024-04-16 20:47:42",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella 1 kg piping bag",
+        "code": "8000500281420",
+        "created_date": "2019-02-12 17:50:09",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella Monoporzioni",
+        "code": "80946458",
+        "created_date": "2018-05-25 20:58:56",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.7,
+        "product_name": "Nutella",
+        "code": "3017620428005",
+        "created_date": "2013-04-25 17:06:31",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella pate a tartiner noisettes-cacao pot 1,35 kg",
+        "code": "8000500292310",
+        "created_date": "2018-07-16 18:32:38",
+        "brands": "Ferrero, Nutella, Nutella Food Service"
+      },
+      {
+        "country": "France",
+        "sugar": 37.5,
+        "product_name": "Glace Coco Nutella",
+        "code": "3770008444492",
+        "created_date": "2019-06-30 13:37:42",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella pate a tartiner noisettes-cacao t750 loop pot de 750 gr",
+        "code": "8000500364680",
+        "created_date": "2020-11-26 22:00:32",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.8,
+        "product_name": "Nutella 30g fergulf",
+        "code": "80051657",
+        "created_date": "2016-03-14 01:19:11",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 14.0,
+        "product_name": "Chaussons au Nutella",
+        "code": "0252787011483",
+        "created_date": "2020-09-12 01:35:43",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 20.0,
+        "product_name": "Galettes Nutella Auchan",
+        "code": "2030500374040",
+        "created_date": "2024-12-22 17:31:58",
+        "brands": "Auchan"
+      },
+      {
+        "country": "France",
+        "sugar": 36.0,
+        "product_name": "Crêpes Nutella",
+        "code": "0205636025919",
+        "created_date": "2020-12-29 22:45:39",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 56.0,
+        "product_name": "Nutella Nutellino Colou 30G / 64",
+        "code": "93504119",
+        "created_date": "2021-01-24 12:47:47",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 19.0,
+        "product_name": "Galette au Nutella",
+        "code": "2648890038703",
+        "created_date": "2021-01-07 00:37:29",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 23.0,
+        "product_name": "Crêpe Nutella",
+        "code": "0209775036089",
+        "created_date": "2020-10-27 14:59:28",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "8000500363102",
+        "created_date": "2022-05-22 15:41:36",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 0.0,
+        "product_name": "Nutella cacao",
+        "code": "8000500059302",
+        "created_date": "2022-02-24 22:44:12",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 49.0,
+        "product_name": "Chocolate brownie",
+        "code": "6956732008323",
+        "created_date": "2021-01-29 20:37:13",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 14.0,
+        "product_name": "Chausson au nutella",
+        "code": "3461180389076",
+        "created_date": "2021-09-18 16:59:03",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 33.3,
+        "product_name": "Mélange pour Brownie - poele en fonte",
+        "code": "3491955384869",
+        "created_date": "2019-12-01 04:18:38",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 37.5,
+        "product_name": "Bâtonnet Yaourt & Fruits Rouges ou Banane Nutella",
+        "code": "3770008444027",
+        "created_date": "2018-06-03 21:28:53",
+        "brands": "Los Pistoleros"
+      },
+      {
+        "country": "France",
+        "sugar": 9.0,
+        "product_name": "Nutella",
+        "code": "3637620425035",
+        "created_date": "2021-11-07 00:44:58",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "8715275266632",
+        "created_date": "2021-12-02 23:38:12",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "8000500193389",
+        "created_date": "2018-09-30 09:35:30",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "80765035",
+        "created_date": "2018-10-01 00:05:10",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "France",
+        "sugar": 55.0,
+        "product_name": "Tartinella goût Bueno",
+        "code": "6135847000259",
+        "created_date": "2022-09-23 13:24:56",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 2.0,
+        "product_name": "vitamine d",
+        "code": "3400930219997",
+        "created_date": "2023-01-04 20:44:09",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 15.9,
+        "product_name": "Fraise fromage frais",
+        "code": "3265776629306",
+        "created_date": "2020-01-31 16:44:03",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "52464843",
+        "created_date": "2024-05-09 18:06:16",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "0062599325433",
+        "created_date": "2021-07-28 22:29:18",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "00291417",
+        "created_date": "2022-10-26 21:05:21",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "00012581",
+        "created_date": "2022-05-28 20:56:06",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "0000905561331",
+        "created_date": "2022-06-26 11:55:48",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 32.0,
+        "product_name": "Tropezienne Nutella décongelé",
+        "code": "2840576064949",
+        "created_date": "2021-09-26 17:05:57",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "nutella",
+        "code": "59037743",
+        "created_date": "2023-03-03 00:48:30",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Échantillon Nutella",
+        "code": "04963691",
+        "created_date": "2023-03-28 19:26:18",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "3017620420078",
+        "created_date": "2017-05-17 20:35:43",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 27.9,
+        "product_name": "KING FUSION au Nutella",
+        "code": "2000000151282",
+        "created_date": "2024-08-21 20:27:58",
+        "brands": "Burger King"
+      },
+      {
+        "country": "France",
+        "sugar": 31.3,
+        "product_name": "Mini KING FUSION au NUTELLA",
+        "code": "2000000151283",
+        "created_date": "2024-08-21 20:30:00",
+        "brands": "Burger King"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella pâte à tartiner",
+        "code": "4383624626754",
+        "created_date": "2024-08-15 13:39:59",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "",
+        "code": "0012970422003",
+        "created_date": "2023-07-07 10:53:42",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella pâte à tartiner aux noisettes et au cacao 600g",
+        "code": "3017620406003",
+        "created_date": "2016-04-14 14:16:23",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Pâte à tartiner",
+        "code": "06644533",
+        "created_date": "2022-09-04 12:37:14",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 25.0,
+        "product_name": "Crêpes Nutella Leclerc",
+        "code": "0205404019683",
+        "created_date": "2024-07-02 17:48:22",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 56.8,
+        "product_name": "Pâte à tartiner nutella",
+        "code": "3017620401688",
+        "created_date": "2017-09-11 21:08:18",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "France",
+        "sugar": 10.0,
+        "product_name": "Nutella",
+        "code": "5601028032933",
+        "created_date": "2024-01-20 15:04:18",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 22.0,
+        "product_name": "New-York roll nutella +Bueno",
+        "code": "2000000298368",
+        "created_date": "2024-05-18 19:44:58",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 66.0,
+        "product_name": "Nutella carrefour",
+        "code": "0038013120200",
+        "created_date": "2023-04-11 21:02:15",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "02713588",
+        "created_date": "2024-05-05 23:56:53",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 56.8,
+        "product_name": "Nutella +10% Gratuit,",
+        "code": "8000500007884",
+        "created_date": "2017-05-06 19:34:06",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Pate a tartiner",
+        "code": "8025620422003",
+        "created_date": "2020-06-20 00:47:52",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 16.0,
+        "product_name": "Crêpe nutella",
+        "code": "3802501000025",
+        "created_date": "2022-10-11 19:34:05",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella Mini",
+        "code": "80768937",
+        "created_date": "2017-12-02 18:38:34",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "3017629554644",
+        "created_date": "2024-02-09 21:17:53",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 8.4,
+        "product_name": "Nutella",
+        "code": "0201078020994",
+        "created_date": "2024-02-03 18:21:57",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 39.0,
+        "product_name": "Crêpes nutella",
+        "code": "2000001181331",
+        "created_date": "2024-01-22 17:11:45",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "8720039038028",
+        "created_date": "2022-09-13 20:48:47",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": null,
+        "code": "0011980401527",
+        "created_date": "2023-07-09 23:57:15",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella Coffret",
+        "code": "3017620420467",
+        "created_date": "2019-03-11 21:10:45",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.8,
+        "product_name": "Nutella",
+        "code": "3017620421044",
+        "created_date": "2016-10-23 17:44:35",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "3017620420009",
+        "created_date": "2018-02-05 20:21:22",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 55.0,
+        "product_name": "Nutella",
+        "code": "3017624047509",
+        "created_date": "2018-01-23 01:33:21",
+        "brands": "Nutella, ferrero"
+      },
+      {
+        "country": "France",
+        "sugar": 56.8,
+        "product_name": "Nutella",
+        "code": "8000500191163",
+        "created_date": "2018-08-22 13:34:10",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.7,
+        "product_name": "Nutella",
+        "code": "3017620425400",
+        "created_date": "2012-10-14 22:45:41",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.8,
+        "product_name": "Nutella",
+        "code": "80050698",
+        "created_date": "2013-02-20 00:49:52",
+        "brands": "Nutella, ferrero"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "3017620420443",
+        "created_date": "2017-12-16 12:22:14",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella pate a tartiner noisettes-cacao",
+        "code": "8000500228876",
+        "created_date": "2020-11-26 22:03:19",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "3017620422027",
+        "created_date": "2018-07-25 10:59:17",
+        "brands": "ferrero"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "nutella",
+        "code": "3017620423468",
+        "created_date": "2018-09-22 03:06:39",
+        "brands": "ferrero"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella pâte à tartiner aux noisettes et au cacao 220g",
+        "code": "3017620402678",
+        "created_date": "2017-03-22 21:56:02",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "9782012805866",
+        "created_date": "2021-08-09 19:27:33",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "France",
+        "sugar": 28.9,
+        "product_name": "Tiramisu nutella banane",
+        "code": "3770014086150",
+        "created_date": "2023-11-10 18:38:46",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 36.0,
+        "product_name": "Crêpes au nutella",
+        "code": "2000000601458",
+        "created_date": "2023-10-25 02:15:46",
+        "brands": ""
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Pâte à tartiner",
+        "code": "55534215",
+        "created_date": "2023-09-17 21:13:36",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "56453065",
+        "created_date": "2023-09-14 03:05:41",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "51457532",
+        "created_date": "2023-07-25 13:53:04",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "06553029",
+        "created_date": "2022-04-18 11:47:11",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Test",
+        "code": "3560070168873",
+        "created_date": "2023-01-12 15:10:22",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "34676714",
+        "created_date": "2022-08-09 12:40:21",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "France",
+        "sugar": 25.3,
+        "product_name": "Mini chaussons au Nutella",
+        "code": "2685235005495",
+        "created_date": "2021-02-24 15:52:35",
+        "brands": "Kirkland"
+      },
+      {
+        "country": "France",
+        "sugar": 32.0,
+        "product_name": "Crêpes Nutella",
+        "code": "0205636022963",
+        "created_date": "2019-03-20 01:50:45",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 32.0,
+        "product_name": "Gâteau recette au Nutella",
+        "code": "5413476994134",
+        "created_date": "2021-07-14 23:40:30",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 85.0,
+        "product_name": "Mélange pour milkshake &quot;pot mason&quot;",
+        "code": "3491955003258",
+        "created_date": "2019-02-20 22:19:55",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 21.0,
+        "product_name": "Crèpes Nutella",
+        "code": "0202901021324",
+        "created_date": "2023-05-22 21:19:32",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 21.0,
+        "product_name": "Dunut nutella",
+        "code": "0302627020998",
+        "created_date": "2021-09-02 21:32:29",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.0,
+        "product_name": "Patte à tartiner",
+        "code": "36661615853654",
+        "created_date": "2020-12-29 18:47:58",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 41.0,
+        "product_name": "Galette Nutella",
+        "code": "3404144444541",
+        "created_date": "2021-01-23 16:15:13",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 32.0,
+        "product_name": "Tropezienne nutella",
+        "code": "2840576065601",
+        "created_date": "2020-10-10 13:25:24",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Pate a tartiner aux noisettes et au cacao",
+        "code": "68435523",
+        "created_date": "2023-03-08 15:34:29",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 19.0,
+        "product_name": "Galette Nutella",
+        "code": "0211356045595",
+        "created_date": "2020-02-01 21:45:27",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 19.0,
+        "product_name": "Galette Nutella",
+        "code": "0209551035756",
+        "created_date": "2020-01-08 15:08:10",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 19.0,
+        "product_name": "Galette Nutella",
+        "code": "0204115039034",
+        "created_date": "2020-01-23 00:28:03",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 23.4,
+        "product_name": "Galette chocolat noisette",
+        "code": "0202109045597",
+        "created_date": "2020-01-08 17:59:09",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "3017620428302",
+        "created_date": "2023-04-02 12:10:50",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 25.0,
+        "product_name": "Crêpes Nutella",
+        "code": "0205404019355",
+        "created_date": "2023-03-27 19:47:31",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella 120 x 15gr",
+        "code": "8000500106877",
+        "created_date": "2018-03-15 01:26:57",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.8,
+        "product_name": "Nutella",
+        "code": "3017620402135",
+        "created_date": "2016-04-06 20:28:54",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "07155598",
+        "created_date": "2022-09-30 00:26:25",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "80845379",
+        "created_date": "2021-02-11 02:17:23",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 91.0,
+        "product_name": "Vanilla flavour milk shake",
+        "code": "0732346512656",
+        "created_date": "2020-08-30 22:52:40",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 32.0,
+        "product_name": "Cast Iron Skillet Brownie",
+        "code": "5397212637045",
+        "created_date": "2021-01-03 02:40:52",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 40.0,
+        "product_name": "Ausweishülle 180X130MM Klapphülle",
+        "code": "20067472",
+        "created_date": "2021-04-19 23:47:35",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 6.0,
+        "product_name": "Chausson Nutella",
+        "code": "3614705724894",
+        "created_date": "2020-10-26 20:27:58",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 12.0,
+        "product_name": "Chaussons au Nutella",
+        "code": "0209604013120",
+        "created_date": "2021-11-07 20:19:35",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Pate a tartiner",
+        "code": "2917666554458",
+        "created_date": "2020-02-01 21:40:16",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 14.0,
+        "product_name": "Chausson au Nutella",
+        "code": "2836712022966",
+        "created_date": "2019-10-26 22:09:34",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "7000556150245",
+        "created_date": "2021-02-05 14:25:43",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "2600403014697",
+        "created_date": "2022-01-30 13:43:40",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "9791036323683",
+        "created_date": "2021-08-20 23:48:15",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "3017620423703",
+        "created_date": "2022-02-03 00:45:16",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 29.0,
+        "product_name": "Creoe Nutella",
+        "code": "2020001035946",
+        "created_date": "2020-06-08 23:46:06",
+        "brands": "E.Leclerc"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "59467656",
+        "created_date": "2022-08-29 14:39:48",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "17762717",
+        "created_date": "2022-08-30 19:53:50",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Fatima",
+        "code": "00636391",
+        "created_date": "2021-07-23 14:57:24",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 22.0,
+        "product_name": "Beignet nutella",
+        "code": "3123456009629",
+        "created_date": "2022-09-12 14:17:47",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "3017620420030",
+        "created_date": "2021-08-26 12:11:42",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "49804294",
+        "created_date": "2022-03-03 13:15:37",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 35.4,
+        "product_name": "Nutella",
+        "code": "8000500604847",
+        "created_date": "2022-01-05 01:23:10",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 9.0,
+        "product_name": "Nutella",
+        "code": "29002146",
+        "created_date": "2022-07-23 13:43:40",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 36.0,
+        "product_name": "Fondants au Nutella",
+        "code": "3498844056852",
+        "created_date": "2019-11-11 01:14:48",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "8000500274415",
+        "created_date": "2019-01-21 19:13:48",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "3017694554457",
+        "created_date": "2018-03-25 15:02:16",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.7,
+        "product_name": "Nutella",
+        "code": "80052036",
+        "created_date": "2012-03-24 01:34:19",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "8000500280706",
+        "created_date": "2018-01-08 02:36:11",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.8,
+        "product_name": "Nutella",
+        "code": "3017620423055",
+        "created_date": "2016-11-28 23:21:02",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Pate a tartiner",
+        "code": "03953952",
+        "created_date": "2020-11-05 23:58:38",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 20.0,
+        "product_name": "Chausson nutella x4",
+        "code": "2030506462239",
+        "created_date": "2022-01-10 22:01:32",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "3017620730702",
+        "created_date": "2021-01-28 12:41:18",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 2.0,
+        "product_name": "Roule au nutella",
+        "code": "0205522019022",
+        "created_date": "2021-11-10 22:15:37",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 9.0,
+        "product_name": "Nutella",
+        "code": "18644334",
+        "created_date": "2021-04-07 14:29:30",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 14.0,
+        "product_name": "Chausson nutella",
+        "code": "0207198011485",
+        "created_date": "2021-08-12 20:24:37",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 19.0,
+        "product_name": "Beignets Nutella",
+        "code": "0202956022963",
+        "created_date": "2021-07-10 20:59:29",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 19.0,
+        "product_name": "petit beignet nutella",
+        "code": "2625086020735",
+        "created_date": "2021-06-23 17:03:52",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 39.0,
+        "product_name": "Roulé Nutella",
+        "code": "3662517056757",
+        "created_date": "2020-12-04 02:25:15",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 14.0,
+        "product_name": "Chausson Nutella x2",
+        "code": "3040123413858",
+        "created_date": "2021-03-26 20:52:25",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 19.0,
+        "product_name": "Beignet nutella",
+        "code": "0205803026893",
+        "created_date": "2021-01-28 21:27:13",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 23.4,
+        "product_name": "Galette Nutella",
+        "code": "3123456006659",
+        "created_date": "2021-01-08 17:43:17",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 19.0,
+        "product_name": "Mini beignet nutella",
+        "code": "2836768013123",
+        "created_date": "2019-10-29 23:10:01",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 38.0,
+        "product_name": "2 Madeleines",
+        "code": "2836772020995",
+        "created_date": "2019-11-02 18:56:37",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 49.9,
+        "product_name": "Nutella Break",
+        "code": "80901211",
+        "created_date": "2018-05-14 22:44:38",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 19.0,
+        "product_name": "Mini beignets au nutella",
+        "code": "0260150013125",
+        "created_date": "2019-11-10 01:19:03",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.7,
+        "product_name": "Nutella",
+        "code": "3017620401701",
+        "created_date": "2018-04-05 00:13:33",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 56.8,
+        "product_name": "Nutella Mini 7er Geschenk-set",
+        "code": "8000500218174",
+        "created_date": "2018-09-02 18:13:00",
+        "brands": "Nutella"
+      },
+      {
+        "country": "France",
+        "sugar": 15.0,
+        "product_name": "Shaker nutella banane",
+        "code": "2000000893266",
+        "created_date": "2020-04-18 19:18:13",
+        "brands": "E.Leclerc"
+      },
+      {
+        "country": "France",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "8000500274279",
+        "created_date": "2018-08-10 16:26:43",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "France",
+        "sugar": 19.0,
+        "product_name": "Beignets nutella",
+        "code": "0205722013783",
+        "created_date": "2020-01-28 00:33:25",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 12.0,
+        "product_name": "Galette Nutella",
+        "code": "3404133334013",
+        "created_date": "2020-01-13 22:28:51",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 14.0,
+        "product_name": "Galette Nutella",
+        "code": "0208444035750",
+        "created_date": "2020-01-05 02:03:30",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 27.6,
+        "product_name": "Nutella Ferrero Crêpes",
+        "code": "8000500333310",
+        "created_date": "2019-10-27 00:11:59",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "France",
+        "sugar": 56.7,
+        "product_name": "Pate A Tartiner Nutella Pot 750G",
+        "code": "3017620425301",
+        "created_date": "2019-02-09 13:56:33",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "France",
+        "sugar": 30.0,
+        "product_name": "Crêpes Nutella",
+        "code": "0222423018046",
+        "created_date": "2019-03-08 14:19:37",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 35.0,
+        "product_name": "Gâteau moelleux au Nutella",
+        "code": "5413476976819",
+        "created_date": "2018-12-17 01:31:07",
+        "brands": null
+      },
+      {
+        "country": "France",
+        "sugar": 29.24,
+        "product_name": "Sundae nutella",
+        "code": "3770008441026",
+        "created_date": "2018-12-09 02:48:35",
+        "brands": null
+      },
+      {
+        "country": "Canada",
+        "sugar": 50.0,
+        "product_name": "Hazelnut Spread with Cocoa",
+        "code": "0062020000743",
+        "created_date": "2014-04-10 20:22:00",
+        "brands": "nutella"
+      },
+      {
+        "country": "Canada",
+        "sugar": 50.0,
+        "product_name": "Nutella",
+        "code": "0068100903126",
+        "created_date": "2021-07-04 20:56:55",
+        "brands": "Kraft Heinz"
+      },
+      {
+        "country": "Canada",
+        "sugar": 55.0,
+        "product_name": "Nutella",
+        "code": "0062020003843",
+        "created_date": "2018-03-18 20:52:56",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "Canada",
+        "sugar": 55.0,
+        "product_name": "Hazelnut Spread With Cocoa",
+        "code": "0064000000743",
+        "created_date": "2025-10-03 08:10:31",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Canada",
+        "sugar": 55.0,
+        "product_name": "Nutella",
+        "code": "0062020000842",
+        "created_date": "2012-12-30 18:32:32",
+        "brands": "Ferrero Canada"
+      },
+      {
+        "country": "Canada",
+        "sugar": 57.894736842105,
+        "product_name": "Original table syrup",
+        "code": "0062639355616",
+        "created_date": "2021-10-26 06:34:50",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Canada",
+        "sugar": 11.0,
+        "product_name": "Nutella",
+        "code": "0062020001849",
+        "created_date": "2021-11-25 04:58:47",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Canada",
+        "sugar": 57.89,
+        "product_name": "Nutella 2 pots x 1 kg",
+        "code": "0062020010285",
+        "created_date": "2020-02-24 04:09:33",
+        "brands": "Nutella Ferrero"
+      },
+      {
+        "country": "Canada",
+        "sugar": 58.0,
+        "product_name": "Nutella",
+        "code": "0062020000316",
+        "created_date": "2017-09-20 22:13:56",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "Canada",
+        "sugar": 23.0,
+        "product_name": "Batonnet de pain",
+        "code": "0062020050564",
+        "created_date": "2020-03-25 05:07:59",
+        "brands": "nutella"
+      },
+      {
+        "country": "Canada",
+        "sugar": 0.018666666666667,
+        "product_name": "Tartinade aux noisettes avec cacao",
+        "code": "0062020030306",
+        "created_date": "2018-09-20 06:18:41",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Italy",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "8000500398418",
+        "created_date": "2022-08-11 16:05:16",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "Italy",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "80051411",
+        "created_date": "2023-09-21 19:48:54",
+        "brands": "Nutella Ferrero"
+      },
+      {
+        "country": "Italy",
+        "sugar": 51.0,
+        "product_name": "Crema Spalmabile",
+        "code": "8023788035646",
+        "created_date": "2023-06-19 02:02:08",
+        "brands": "vegamo"
+      },
+      {
+        "country": "Italy",
+        "sugar": 51.0,
+        "product_name": "Crema pan di stelle",
+        "code": "80854630",
+        "created_date": "2022-08-18 16:32:21",
+        "brands": "Barilla"
+      },
+      {
+        "country": "Italy",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "0000844112871",
+        "created_date": "2022-11-19 02:13:00",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Italy",
+        "sugar": 56.0,
+        "product_name": "Ferrero",
+        "code": "4519123613623",
+        "created_date": "2021-12-27 21:53:29",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Italy",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "45131530",
+        "created_date": "2023-04-19 00:01:29",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Italy",
+        "sugar": 51.0,
+        "product_name": "Nutella cacao nocciole e soia",
+        "code": "7901019282018",
+        "created_date": "2022-10-13 23:04:29",
+        "brands": null
+      },
+      {
+        "country": "Italy",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "49983333",
+        "created_date": "2022-07-29 12:39:31",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Italy",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "07781957",
+        "created_date": "2021-11-11 23:36:30",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Italy",
+        "sugar": 56.3,
+        "product_name": "Nutella Ferrero",
+        "code": "8000500647554",
+        "created_date": "2022-09-03 14:45:29",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Italy",
+        "sugar": 8.0,
+        "product_name": "Nutella",
+        "code": "4337182033813",
+        "created_date": "2022-04-15 23:35:01",
+        "brands": "Metro Chef"
+      },
+      {
+        "country": "Italy",
+        "sugar": 56.8,
+        "product_name": "Nutella",
+        "code": "4030700161233",
+        "created_date": "2022-11-08 18:31:29",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Italy",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "3045386753451",
+        "created_date": "2023-03-08 00:31:05",
+        "brands": null
+      },
+      {
+        "country": "Italy",
+        "sugar": 27.7,
+        "product_name": "Biscotti  nutella senza glutine",
+        "code": "1015400000009",
+        "created_date": "2023-01-31 03:08:10",
+        "brands": null
+      },
+      {
+        "country": "Italy",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "32235463",
+        "created_date": "2022-10-13 11:44:40",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Italy",
+        "sugar": 56.3,
+        "product_name": "Saila",
+        "code": "80045267",
+        "created_date": "2022-12-16 20:48:52",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Italy",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "8000509357799",
+        "created_date": "2022-02-05 17:21:41",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Italy",
+        "sugar": 10.0,
+        "product_name": "Fiocchi di avena",
+        "code": "8007480000140",
+        "created_date": "2021-03-11 15:54:27",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Italy",
+        "sugar": 11.0,
+        "product_name": "Crema spalmabile uguale alla nutella",
+        "code": "15109859",
+        "created_date": "2021-09-09 13:17:18",
+        "brands": "SZ"
+      },
+      {
+        "country": "Italy",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "8000500357781",
+        "created_date": "2021-06-19 14:26:30",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "Italy",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "8000500368039",
+        "created_date": "2021-01-31 04:05:32",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Italy",
+        "sugar": 57.5,
+        "product_name": "Nutella",
+        "code": "8000500353349",
+        "created_date": "2021-11-17 01:31:07",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Italy",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "18759587",
+        "created_date": "2021-10-29 18:29:52",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Italy",
+        "sugar": 35.4,
+        "product_name": "Nutella",
+        "code": "8000500379059",
+        "created_date": "2022-01-09 15:04:12",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Italy",
+        "sugar": 11.8,
+        "product_name": "Nutella",
+        "code": "39424556",
+        "created_date": "2021-08-27 21:57:53",
+        "brands": "Fanta"
+      },
+      {
+        "country": "Italy",
+        "sugar": 3.1,
+        "product_name": "Nutella",
+        "code": "8003650009869",
+        "created_date": "2022-04-04 23:48:27",
+        "brands": null
+      },
+      {
+        "country": "Italy",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "02552337",
+        "created_date": "2022-03-21 01:22:02",
+        "brands": null
+      },
+      {
+        "country": "Italy",
+        "sugar": 54.3,
+        "product_name": "Confetti cocco e nutella",
+        "code": "8022470222449",
+        "created_date": "2021-09-29 17:41:32",
+        "brands": null
+      },
+      {
+        "country": "Italy",
+        "sugar": 0.0,
+        "product_name": "nutella",
+        "code": "0806891765307",
+        "created_date": "2021-06-07 00:46:56",
+        "brands": null
+      },
+      {
+        "country": "Italy",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "8000500617854",
+        "created_date": "2020-11-14 14:27:11",
+        "brands": "Nutella"
+      },
+      {
+        "country": "Australia",
+        "sugar": 25.0,
+        "product_name": "Nutella Filled Lamington",
+        "code": "9344209023691",
+        "created_date": "2026-01-07 13:39:02",
+        "brands": "LaManna"
+      },
+      {
+        "country": "Australia",
+        "sugar": 56.0,
+        "product_name": "Hazelnut Spread with Cocoa",
+        "code": "9300698001473",
+        "created_date": "2018-09-21 06:42:31",
+        "brands": "nutella"
+      },
+      {
+        "country": "Australia",
+        "sugar": 56.0,
+        "product_name": "Hazelnut Spread with Cocoa",
+        "code": "0062020000248",
+        "created_date": "2015-11-19 06:48:00",
+        "brands": "nutella"
+      },
+      {
+        "country": "Australia",
+        "sugar": 35.0,
+        "product_name": "Nutella Protein Ball",
+        "code": "9358957000972",
+        "created_date": "2025-12-20 07:41:22",
+        "brands": "Live Fit Nutrition"
+      },
+      {
+        "country": "Australia",
+        "sugar": 57.3,
+        "product_name": "nutella",
+        "code": "9300698000216",
+        "created_date": "2018-08-23 11:38:43",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "Australia",
+        "sugar": 56.3,
+        "product_name": "Nutella",
+        "code": "9300698000643",
+        "created_date": "2016-08-01 05:48:25",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "Australia",
+        "sugar": 56.3,
+        "product_name": "NUTELLA H/NUT CHOC SPRD 1Kg",
+        "code": "9300698000148",
+        "created_date": "2024-07-27 11:16:20",
+        "brands": "Ferrero, Nutella"
+      },
+      {
+        "country": "Australia",
+        "sugar": 8.3999996185303,
+        "product_name": "nutella",
+        "code": "9300698501539",
+        "created_date": "2020-11-08 12:18:55",
+        "brands": "nutella"
+      },
+      {
+        "country": "Australia",
+        "sugar": 56.0,
+        "product_name": "(BB) Nutella",
+        "code": "9300698500556",
+        "created_date": "2020-06-07 14:21:11",
+        "brands": "Ferrero"
+      },
+      {
+        "country": "Australia",
+        "sugar": 52.3,
+        "product_name": "Nutino nutella",
+        "code": "9310631621538",
+        "created_date": "2018-10-29 06:00:13",
+        "brands": "Nutino"
+      }
+    ],
+    "llm_insight": {
+      "claim": "Dramatic difference between European and North American markets",
+      "verdict": "MISLEADING",
+      "explanation": "Germany and Belgium have nearly identical sugar content to US. The difference is between US and France/Spain, not US and all of Europe.",
+      "top_discriminator": "Sugar Content (13.86% variance explained)"
+    }
+  },
+  "regulatory": {
+    "patterns": [
+      {
+        "Country": "Spain",
+        "Products": 14,
+        "EU Brackets [SOJA]": "0/9 (0%)",
+        "Contains Statement": "0/9 (0%)",
+        "Bold/Caps": "0/9 (0%)"
+      },
+      {
+        "Country": "France",
+        "Products": 240,
+        "EU Brackets [SOJA]": "17/54 (31%)",
+        "Contains Statement": "2/54 (4%)",
+        "Bold/Caps": "29/54 (54%)"
+      },
+      {
+        "Country": "Canada",
+        "Products": 15,
+        "EU Brackets [SOJA]": "0/10 (0%)",
+        "Contains Statement": "1/10 (10%)",
+        "Bold/Caps": "3/10 (30%)"
+      },
+      {
+        "Country": "Italy",
+        "Products": 39,
+        "EU Brackets [SOJA]": "0/4 (0%)",
+        "Contains Statement": "0/4 (0%)",
+        "Bold/Caps": "1/4 (25%)"
+      },
+      {
+        "Country": "Australia",
+        "Products": 14,
+        "EU Brackets [SOJA]": "0/9 (0%)",
+        "Contains Statement": "4/9 (44%)",
+        "Bold/Caps": "1/9 (11%)"
+      }
+    ],
+    "references": {
+      "EU": {
+        "regulation": "Regulation (EU) No 1169/2011",
+        "article": "Article 21",
+        "requirement": "Allergens must be emphasized (bold, caps, or brackets)",
+        "link": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R1169"
+      },
+      "US": {
+        "regulation": "Food Allergen Labeling and Consumer Protection Act (FALCPA)",
+        "code": "21 CFR 101.22",
+        "requirement": "Contains statement OR allergen in ingredient list",
+        "link": "https://www.fda.gov/food/food-allergensgluten-free-guidance-documents-regulatory-information/food-allergen-labeling-and-consumer-protection-act-2004-falcpa"
+      },
+      "Australia": {
+        "regulation": "Food Standards Code Standard 1.2.3",
+        "requirement": "Contains statement required",
+        "link": "https://www.foodstandards.gov.au/code/Pages/default.aspx"
+      }
+    }
+  },
+  "allergens": {
+    "matrix": [
+      {
+        "Country": "Ireland",
+        "Total Products": 13,
+        "milk": 0.0,
+        "nuts": 0.0,
+        "soy": 0.0,
+        "gluten": 0.0,
+        "eggs": 0.0,
+        "peanuts": 0.0
+      },
+      {
+        "Country": "Us",
+        "Total Products": 6,
+        "milk": 0.0,
+        "nuts": 0.0,
+        "soy": 0.0,
+        "gluten": 0.0,
+        "eggs": 0.0,
+        "peanuts": 0.0
+      },
+      {
+        "Country": "Spain",
+        "Total Products": 14,
+        "milk": 0.0,
+        "nuts": 0.0,
+        "soy": 0.0,
+        "gluten": 0.0,
+        "eggs": 0.0,
+        "peanuts": 0.0
+      },
+      {
+        "Country": "De",
+        "Total Products": 3,
+        "milk": 0.0,
+        "nuts": 0.0,
+        "soy": 0.0,
+        "gluten": 0.0,
+        "eggs": 0.0,
+        "peanuts": 0.0
+      },
+      {
+        "Country": "France",
+        "Total Products": 240,
+        "milk": 12.083333333333334,
+        "nuts": 11.666666666666666,
+        "soy": 12.083333333333334,
+        "gluten": 0.4166666666666667,
+        "eggs": 0.4166666666666667,
+        "peanuts": 0.0
+      },
+      {
+        "Country": "Canada",
+        "Total Products": 15,
+        "milk": 26.666666666666668,
+        "nuts": 26.666666666666668,
+        "soy": 20.0,
+        "gluten": 0.0,
+        "eggs": 0.0,
+        "peanuts": 0.0
+      },
+      {
+        "Country": "Italy",
+        "Total Products": 39,
+        "milk": 0.0,
+        "nuts": 0.0,
+        "soy": 5.128205128205128,
+        "gluten": 0.0,
+        "eggs": 0.0,
+        "peanuts": 0.0
+      },
+      {
+        "Country": "Australia",
+        "Total Products": 14,
+        "milk": 28.57142857142857,
+        "nuts": 28.57142857142857,
+        "soy": 42.857142857142854,
+        "gluten": 0.0,
+        "eggs": 0.0,
+        "peanuts": 0.0
+      }
+    ],
+    "color_scale": {
+      "low": {
+        "range": [
+          0,
+          30
+        ],
+        "color": "#4caf50",
+        "label": "Low"
+      },
+      "medium": {
+        "range": [
+          30,
+          70
+        ],
+        "color": "#ffeb3b",
+        "label": "Medium"
+      },
+      "high": {
+        "range": [
+          70,
+          100
+        ],
+        "color": "#f44336",
+        "label": "High"
+      }
+    }
+  },
+  "reformulation": {
+    "timeline": [
+      {
+        "year": 2013,
+        "products": 15,
+        "palm_oil_pct": 80.0,
+        "sunflower_lecithin_pct": 0.0,
+        "vanillin_pct": 100.0
+      },
+      {
+        "year": 2015,
+        "products": 13,
+        "palm_oil_pct": 61.53846153846154,
+        "sunflower_lecithin_pct": 0.0,
+        "vanillin_pct": 53.84615384615385
+      },
+      {
+        "year": 2016,
+        "products": 13,
+        "palm_oil_pct": 84.61538461538461,
+        "sunflower_lecithin_pct": 0.0,
+        "vanillin_pct": 92.3076923076923
+      },
+      {
+        "year": 2017,
+        "products": 21,
+        "palm_oil_pct": 80.95238095238095,
+        "sunflower_lecithin_pct": 0.0,
+        "vanillin_pct": 76.19047619047619
+      },
+      {
+        "year": 2018,
+        "products": 48,
+        "palm_oil_pct": 54.166666666666664,
+        "sunflower_lecithin_pct": 2.083333333333333,
+        "vanillin_pct": 52.083333333333336
+      },
+      {
+        "year": 2019,
+        "products": 34,
+        "palm_oil_pct": 20.588235294117645,
+        "sunflower_lecithin_pct": 0.0,
+        "vanillin_pct": 14.705882352941178
+      },
+      {
+        "year": 2020,
+        "products": 83,
+        "palm_oil_pct": 19.27710843373494,
+        "sunflower_lecithin_pct": 0.0,
+        "vanillin_pct": 14.457831325301203
+      },
+      {
+        "year": 2021,
+        "products": 98,
+        "palm_oil_pct": 11.224489795918368,
+        "sunflower_lecithin_pct": 0.0,
+        "vanillin_pct": 6.122448979591836
+      },
+      {
+        "year": 2022,
+        "products": 139,
+        "palm_oil_pct": 6.474820143884892,
+        "sunflower_lecithin_pct": 0.7194244604316548,
+        "vanillin_pct": 5.755395683453238
+      },
+      {
+        "year": 2023,
+        "products": 67,
+        "palm_oil_pct": 14.925373134328357,
+        "sunflower_lecithin_pct": 0.0,
+        "vanillin_pct": 14.925373134328357
+      },
+      {
+        "year": 2024,
+        "products": 65,
+        "palm_oil_pct": 9.230769230769232,
+        "sunflower_lecithin_pct": 0.0,
+        "vanillin_pct": 6.153846153846154
+      },
+      {
+        "year": 2025,
+        "products": 52,
+        "palm_oil_pct": 9.615384615384617,
+        "sunflower_lecithin_pct": 1.9230769230769231,
+        "vanillin_pct": 7.6923076923076925
+      },
+      {
+        "year": 2026,
+        "products": 5,
+        "palm_oil_pct": 0.0,
+        "sunflower_lecithin_pct": 0.0,
+        "vanillin_pct": 0.0
+      }
+    ],
+    "sugar_by_year": [
+      {
+        "created_year": 2013,
+        "avg_sugar": 56.55,
+        "std_sugar": 0.28,
+        "count": 14
+      },
+      {
+        "created_year": 2015,
+        "avg_sugar": 56.32,
+        "std_sugar": 0.26,
+        "count": 10
+      },
+      {
+        "created_year": 2016,
+        "avg_sugar": 56.47,
+        "std_sugar": 0.36,
+        "count": 13
+      },
+      {
+        "created_year": 2017,
+        "avg_sugar": 56.53,
+        "std_sugar": 0.47,
+        "count": 19
+      },
+      {
+        "created_year": 2018,
+        "avg_sugar": 52.81,
+        "std_sugar": 10.49,
+        "count": 40
+      },
+      {
+        "created_year": 2019,
+        "avg_sugar": 41.82,
+        "std_sugar": 20.35,
+        "count": 25
+      },
+      {
+        "created_year": 2020,
+        "avg_sugar": 42.04,
+        "std_sugar": 20.32,
+        "count": 50
+      },
+      {
+        "created_year": 2021,
+        "avg_sugar": 38.13,
+        "std_sugar": 20.47,
+        "count": 59
+      },
+      {
+        "created_year": 2022,
+        "avg_sugar": 48.12,
+        "std_sugar": 17.65,
+        "count": 102
+      },
+      {
+        "created_year": 2023,
+        "avg_sugar": 49.1,
+        "std_sugar": 14.17,
+        "count": 44
+      },
+      {
+        "created_year": 2024,
+        "avg_sugar": 36.48,
+        "std_sugar": 17.95,
+        "count": 33
+      },
+      {
+        "created_year": 2025,
+        "avg_sugar": 52.74,
+        "std_sugar": 33.78,
+        "count": 18
+      }
+    ],
+    "hypothesis": "Partially supported - sunflower lecithin emergence suggests ongoing experimentation"
+  }
+}

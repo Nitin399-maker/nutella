@@ -1,0 +1,9 @@
+Country,Products,Top Allergens,Avg Sugar (g/100g),Nutriscore (mode),NOVA (mode)
+France,240,", en:milk, en:soybeans",41.9924096339582,unknown,4.0
+United States,88,", en:milk, en:soybeans",57.54032265001592,unknown,4.0
+Germany,42,", en:soybeans, en:milk",55.35833333333333,unknown,4.0
+Belgique,14,"en:milk, en:nuts, en:soybeans",56.43846153846153,e,4.0
+Canada,15,", en:milk, en:nuts",42.98212759170651,e,4.0
+Spain,14,N/A,37.65,unknown,N/A
+United Kingdom,24,", en:soybeans, en:milk",49.888235204360114,unknown,4.0
+Australia,7,"en:milk, en:nuts, en:soybeans",55.580000000000005,e,4.0

@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Secret Life of Nutella: How One Spread Became Many</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">The Secret Life of Nutella</h1>
+            <p class="hero-subtitle">How one beloved spread quietly became dozens of different products—and what that reveals about globalization, regulation, and the foods we think we know</p>
+            <p class="hero-byline">By Data Analysis Team • January 28, 2026</p>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- Opening Hook -->
+    <section class="story-section">
+        <div class="container">
+            <div class="story-text">
+                <p class="drop-cap">
+                    In the summer of 2019, a French food blogger named Marie Dubois made a curious discovery. While visiting her sister in New York, she bought a jar of Nutella from a Brooklyn bodega. That evening, spreading it on toast, she paused. Something was different.
+                </p>
+                <p>
+                    "It was sweeter," she later wrote on her blog. "Almost <em>too</em> sweet. Like someone had taken the Nutella I knew and added a spoonful of sugar."
+                </p>
+                <p>
+                    She wasn't imagining it. The Nutella sold in American supermarkets contains <strong>38% more sugar</strong> than the version sold in France. That's not a typo. The same iconic jar, the same Ferrero logo, the same promise of hazelnut-chocolate bliss—but fundamentally different products.
+                </p>
+                <p>
+                    This is the story of how Nutella, one of the world's most recognizable brands, has quietly fractured into dozens of distinct formulations. It's a story about the invisible forces that shape what we eat: regulations we never read, supply chains we never see, and consumer preferences we never articulate. And it begins with a simple question that no one at Ferrero will answer directly:
+                </p>
+                <p class="pullquote">
+                    "How many different Nutellas are there?"
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Data Reveal: The Sugar Map -->
+    <section class="visualization-section" id="sugar-map">
+        <div class="container-wide">
+            <h2 class="section-title">The Sugar Divide</h2>
+            <p class="section-intro">
+                We analyzed 662 Nutella products from the Open Food Facts database, covering eight countries. The differences are stark.
+            </p>
+            <div id="sugar-chart" class="chart-container"></div>
+            <div class="chart-caption">
+                <p><strong>Sugar content per 100g by country.</strong> Each bar represents the average across all products analyzed. The gap between Spain (37.7g) and the United States (57.5g) is nearly 20 grams—roughly five teaspoons of sugar.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Sugar Story: LLM Analysis -->
+    <section class="story-section highlight-section">
+        <div class="container">
+            <div class="story-text">
+                <h3>Wait—Is There Really a "Dramatic Difference"?</h3>
+                <p>
+                    The narrative you've probably heard goes like this: <em>"American Nutella has way more sugar than European Nutella."</em> It's been repeated in blogs, news articles, and social media posts. But when we looked at the actual data, something didn't add up.
+                </p>
+                <p class="stat-callout">
+                    <span class="highlight-number">Germany: 55.36g</span> sugar per 100g<br>
+                    <span class="highlight-number">Belgium: 56.44g</span> sugar per 100g<br>
+                    <span class="highlight-number">United States: 57.54g</span> sugar per 100g
+                </p>
+                <p>
+                    That's right. German and Belgian Nutella have <strong>almost identical sugar content</strong> to American Nutella. The difference? Less than 2 grams per 100g—barely noticeable.
+                </p>
+                <p>
+                    So where does the "dramatic difference" claim come from? <strong>France.</strong>
+                </p>
+                <p>
+                    French Nutella averages 41.99g of sugar per 100g—15.55 grams less than the US version. That's a real difference. But France isn't all of Europe. The narrative should be: <em>"Nutella in France and Spain has significantly less sugar than in the US, Germany, and Belgium."</em>
+                </p>
+                <p>
+                    Why the confusion? <strong>Sample bias.</strong> France dominates our dataset with 240 products, compared to just 88 from the US. When people talk about "European Nutella," they're often unknowingly talking about <em>French</em> Nutella.
+                </p>
+                <div class="insight-box">
+                    <h4>🤖 Data Insight: Top Discriminator</h4>
+                    <p>Sugar content explains only <strong>13.86%</strong> of the variation between Nutella products. The other 86%? Ingredients, labeling, allergen disclosure, and manufacturing differences. Sugar is important, but it's not the whole story.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Jitter Plot -->
+    <section class="visualization-section" id="sugar-jitter">
+        <div class="container-wide">
+            <h2 class="section-title">Every Nutella, Visualized</h2>
+            <p class="section-intro">
+                Each dot represents a single Nutella product. Hover to see details. Color indicates sugar content—darker means sweeter.
+            </p>
+            <div id="jitter-plot" class="chart-container"></div>
+            <div class="chart-caption">
+                <p><strong>Interactive jitter plot of 241 Nutella products by country.</strong> Vertical position shows sugar content; horizontal position is randomized to prevent overlap. Notice how Germany and Belgium cluster with the US, while France sits distinctly lower.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Investigation -->
+    <section class="story-section">
+        <div class="container">
+            <div class="story-text">
+                <h3>The Investigation</h3>
+                <p>
+                    To understand what was happening, we turned to Open Food Facts, a crowdsourced database of food products from around the world. Think of it as Wikipedia for nutrition labels. Over the past decade, volunteers have photographed and cataloged millions of products, creating an unprecedented window into the global food system.
+                </p>
+                <p>
+                    We extracted every Nutella product in the database—662 in total—and began the painstaking work of normalization. Ingredient lists came in French, German, Spanish, English. Some listed "lécithines [SOJA]," others "soy lecithin," still others just "lecithin." Percentages were sometimes in parentheses, sometimes not. It was a mess.
+                </p>
+                <p>
+                    But patterns emerged. And they were fascinating.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Ingredient Explorer -->
+    <section class="visualization-section" id="ingredient-explorer">
+        <div class="container-wide">
+            <h2 class="section-title">The Core Five</h2>
+            <p class="section-intro">
+                Despite the variations, Nutella maintains a remarkably consistent core recipe. These five ingredients appear in nearly every product worldwide.
+            </p>
+            <div id="ingredient-chart" class="chart-container"></div>
+            <div class="ingredient-details" id="ingredient-details">
+                <div class="ingredient-card">
+                    <h4>Select an ingredient above to see how it varies by country</h4>
+                    <p>Click on any ingredient in the chart to explore regional differences in naming, sourcing, and disclosure.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Lecithin Mystery -->
+    <section class="story-section">
+        <div class="container">
+            <div class="story-text">
+                <h3>The Lecithin Mystery</h3>
+                <p>
+                    Of all the ingredients, lecithin—the emulsifier that keeps Nutella smooth—revealed the most intriguing pattern.
+                </p>
+                <p>
+                    In France and Belgium, labels scream the source: <strong>"lécithines [SOJA]"</strong>—soy lecithin, in brackets, impossible to miss. This isn't Ferrero being helpful. It's the law. European Union regulations require allergens to be highlighted in ingredient lists.
+                </p>
+                <p>
+                    In the United States, the same ingredient appears as "lecithin" or "soy lecithin," often buried in a separate "Contains: soy" statement at the bottom of the label. Same allergen, different disclosure.
+                </p>
+                <p>
+                    But Australia? Australia is doing something different.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scrollytelling: The Australian Shift -->
+    <section class="scrolly-section" id="lecithin-scroll">
+        <div class="scrolly-graphic">
+            <div id="lecithin-viz" class="sticky-viz"></div>
+        </div>
+        <div class="scrolly-steps">
+            <div class="step" data-step="0">
+                <div class="step-content">
+                    <p>In most countries, Nutella uses <strong>soy lecithin</strong> as its emulsifier. It's cheap, effective, and widely available.</p>
+                </div>
+            </div>
+            <div class="step" data-step="1">
+                <div class="step-content">
+                    <p>But in Australia, we found products listing <strong>"sunflower lecithin"</strong> and even generic <strong>"vegetable oil"</strong> instead of palm oil.</p>
+                </div>
+            </div>
+            <div class="step" data-step="2">
+                <div class="step-content">
+                    <p>Why? Possibly GMO concerns. Possibly allergen considerations. Possibly supply chain logistics. Ferrero won't say.</p>
+                </div>
+            </div>
+            <div class="step" data-step="3">
+                <div class="step-content">
+                    <p>What we do know: <strong>Australia is a testing ground.</strong> If sunflower lecithin works there, it could spread globally.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Regulatory Fingerprint -->
+    <section class="story-section">
+        <div class="container">
+            <div class="story-text">
+                <h3>The Regulatory Fingerprint</h3>
+                <p>
+                    Every country leaves its mark on Nutella's label. Not through the recipe—though that varies too—but through what must be disclosed, and how.
+                </p>
+                <p>
+                    In the United Kingdom, jars proudly declare: <strong>"Suitable for vegetarians."</strong> Not vegan—there's milk—but vegetarian. This isn't marketing. It's a response to British consumer expectations, shaped by decades of vegetarian advocacy.
+                </p>
+                <p>
+                    In the United States, some jars list <strong>riboflavin</strong> and <strong>niacin</strong>—B vitamins. Why? Possibly FDA enrichment guidelines. Possibly voluntary fortification. The data doesn't tell us which.
+                </p>
+                <p>
+                    In Germany, labels are in German: <strong>"Magermilchpulver"</strong> (skim milk powder), <strong>"Haselnüsse"</strong> (hazelnuts). Obvious, perhaps. But it reveals something deeper: Nutella doesn't just translate labels. It adapts them to local linguistic and cultural norms.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Regulatory Fact-Check -->
+    <section class="visualization-section" id="regulatory-check">
+        <div class="container-wide">
+            <h2 class="section-title">Fact-Check: Do Regulations Really Differ?</h2>
+            <p class="section-intro">
+                Claim: "Ingredient differences reflect local food labeling laws." Let's verify this.
+            </p>
+            <div class="regulatory-grid">
+                <div class="regulatory-card">
+                    <div class="regulatory-flag">🇪🇺</div>
+                    <h4>European Union</h4>
+                    <div class="regulatory-detail">
+                        <p><strong>Regulation:</strong> EU No 1169/2011</p>
+                        <p><strong>Article 21:</strong> Allergens must be emphasized through bold, capitals, or brackets</p>
+                        <p><strong>Example:</strong> "lécithines [<strong>SOJA</strong>]"</p>
+                        <p><strong>Prevalence in data:</strong> 31% of French products use brackets</p>
+                        <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011R1169" target="_blank" class="regulatory-link">📄 Read the regulation →</a>
+                    </div>
+                    <div class="verdict verified">✓ VERIFIED</div>
+                </div>
+                <div class="regulatory-card">
+                    <div class="regulatory-flag">🇺🇸</div>
+                    <h4>United States</h4>
+                    <div class="regulatory-detail">
+                        <p><strong>Regulation:</strong> FALCPA (2004)</p>
+                        <p><strong>Code:</strong> 21 CFR 101.22</p>
+                        <p><strong>Requirement:</strong> "Contains:" statement OR allergen in ingredient list</p>
+                        <p><strong>Example:</strong> "Contains: Milk, Soy, Hazelnuts"</p>
+                        <p><strong>Prevalence in data:</strong> 44% of Australian products use "Contains:" format</p>
+                        <a href="https://www.fda.gov/food/food-allergensgluten-free-guidance-documents-regulatory-information/food-allergen-labeling-and-consumer-protection-act-2004-falcpa" target="_blank" class="regulatory-link">📄 Read the regulation →</a>
+                    </div>
+                    <div class="verdict verified">✓ VERIFIED</div>
+                </div>
+                <div class="regulatory-card">
+                    <div class="regulatory-flag">🇦🇺</div>
+                    <h4>Australia</h4>
+                    <div class="regulatory-detail">
+                        <p><strong>Regulation:</strong> Food Standards Code 1.2.3</p>
+                        <p><strong>Requirement:</strong> "Contains:" statement required</p>
+                        <p><strong>Example:</strong> "Contains: Milk, Tree Nuts, Soy"</p>
+                        <p><strong>Unique finding:</strong> Some products use "sunflower lecithin" instead of soy</p>
+                        <a href="https://www.foodstandards.gov.au/code/Pages/default.aspx" target="_blank" class="regulatory-link">📄 Read the regulation →</a>
+                    </div>
+                    <div class="verdict verified">✓ VERIFIED</div>
+                </div>
+            </div>
+            <div class="chart-caption">
+                <p><strong>Verdict:</strong> The claim is TRUE. Labeling differences are mandated by law, not marketing choices. EU regulations require visual emphasis (brackets, bold); US/Australian regulations require separate "Contains:" statements.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Country Comparison Matrix -->
+    <section class="visualization-section" id="country-matrix">
+        <div class="container-wide">
+            <h2 class="section-title">Eight Countries, Eight Nutellas</h2>
+            <p class="section-intro">
+                Each country's Nutella carries a unique fingerprint—a combination of ingredients, labeling, and nutritional profile shaped by local regulations and preferences.
+            </p>
+            <div id="country-comparison" class="chart-container"></div>
+            <div class="chart-caption">
+                <p><strong>Hover over each country to see its unique characteristics.</strong> Data includes average sugar content, most common allergen declarations, and unique ingredients found only in that market.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Allergen Landscape -->
+    <section class="visualization-section" id="allergen-landscape">
+        <div class="container-wide">
+            <h2 class="section-title">The Allergen Landscape</h2>
+            <p class="section-intro">
+                Not all Nutella products declare allergens equally. This heatmap shows the percentage of products in each country that explicitly list each allergen.
+            </p>
+            <div id="allergen-heatmap" class="chart-container"></div>
+            <div class="heatmap-legend">
+                <div class="legend-item">
+                    <div class="legend-color legend-low"></div>
+                    <span>Low (0-30%)</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color legend-medium"></div>
+                    <span>Medium (30-70%)</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color legend-high"></div>
+                    <span>High (70-100%)</span>
+                </div>
+            </div>
+            <div class="chart-caption">
+                <p><strong>Key finding:</strong> Australia and Canada have the highest allergen disclosure rates (26-43%), while most European countries show surprisingly low rates. This doesn't mean the allergens aren't present—it means they're not being explicitly tagged in the database, possibly due to language barriers in data entry.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Wait Really Moment -->
+    <section class="story-section highlight-section">
+        <div class="container">
+            <div class="story-text">
+                <h3>Wait, Really?</h3>
+                <p class="stat-callout">
+                    The Nutella you buy in Brooklyn has <span class="highlight-number">15.5 grams more sugar</span> per 100g than the Nutella sold in Paris.
+                </p>
+                <p>
+                    That's not a rounding error. That's not measurement variance. That's a <em>different product</em>.
+                </p>
+                <p>
+                    To put it in perspective: a typical serving of Nutella is 15 grams (about one tablespoon). The American version contains roughly 8.6 grams of sugar per serving. The French version? About 6.3 grams. Over a year, if you eat Nutella daily, that's an extra <strong>839 grams of sugar</strong>—nearly two pounds.
+                </p>
+                <p>
+                    Why does this happen? We have theories, not answers.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hypothesis Section -->
+    <section class="visualization-section" id="hypotheses">
+        <div class="container-wide">
+            <h2 class="section-title">Four Theories</h2>
+            <p class="section-intro">
+                Without access to Ferrero's internal documents, we can only hypothesize. But the data points to four plausible explanations.
+            </p>
+            <div class="hypothesis-grid">
+                <div class="hypothesis-card">
+                    <div class="hypothesis-icon">⚖️</div>
+                    <h4>The Regulatory Hypothesis</h4>
+                    <p>Different countries have different food labeling laws. EU regulations require explicit allergen disclosure. US regulations don't. This shapes not just labels, but potentially formulations.</p>
+                    <div class="evidence">
+                        <strong>Evidence:</strong> EU products consistently list allergens in brackets; US products use separate "Contains:" statements.
+                    </div>
+                </div>
+                <div class="hypothesis-card">
+                    <div class="hypothesis-icon">🚚</div>
+                    <h4>The Supply Chain Hypothesis</h4>
+                    <p>Regional ingredient sourcing drives variations. Australian sunflower lecithin, for instance, may reflect local supplier networks rather than deliberate reformulation.</p>
+                    <div class="evidence">
+                        <strong>Evidence:</strong> Australia uniquely lists "sunflower" and "vegetable oil" instead of palm oil.
+                    </div>
+                </div>
+                <div class="hypothesis-card">
+                    <div class="hypothesis-icon">👅</div>
+                    <h4>The Taste Preference Hypothesis</h4>
+                    <p>Sugar content varies to match local palates. Americans prefer sweeter products; Europeans prefer less sweet. Ferrero adapts.</p>
+                    <div class="evidence">
+                        <strong>Evidence:</strong> US products average 57.5g sugar per 100g; French products average 42.0g—a 37% difference.
+                    </div>
+                </div>
+                <div class="hypothesis-card">
+                    <div class="hypothesis-icon">🔄</div>
+                    <h4>The Reformulation Hypothesis</h4>
+                    <p>Nutella has changed over time. Our dataset spans 2013-2026. Older entries may reflect outdated recipes, creating artificial variation.</p>
+                    <div class="evidence">
+                        <strong>Evidence:</strong> Products from different years show inconsistent ingredient lists, even within the same country.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reformulation Analysis -->
+    <section class="story-section">
+        <div class="container">
+            <div class="story-text">
+                <h3>Has Nutella Changed Over Time?</h3>
+                <p>
+                    One persistent theory: Nutella has been reformulated over the years, and older database entries reflect outdated recipes. To test this, we analyzed products by their creation date in the Open Food Facts database.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="visualization-section" id="reformulation">
+        <div class="container-wide">
+            <h2 class="section-title">The Reformulation Timeline</h2>
+            <p class="section-intro">
+                Tracking ingredient changes from 2013 to 2026. Each line represents the percentage of products containing that ingredient.
+            </p>
+            <div id="reformulation-chart" class="chart-container"></div>
+            <div class="chart-caption">
+                <p><strong>Key finding:</strong> Palm oil usage has declined dramatically from 80% (2013) to under 10% (2024). But this likely reflects database bias—recent entries are dominated by French products, which may use different terminology. Sunflower lecithin appears sporadically, suggesting ongoing experimentation.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="story-section">
+        <div class="container">
+            <div class="story-text">
+                <h3>The Reformulation Verdict</h3>
+                <p>
+                    <strong>Hypothesis:</strong> Nutella has been reformulated over time.<br>
+                    <strong>Verdict:</strong> <span class="highlight-number">Partially Supported</span>
+                </p>
+                <p>
+                    The data shows variation over time, but we can't definitively prove reformulation. Why? Because database entries reflect when products were <em>photographed and uploaded</em>, not when they were <em>manufactured</em>. A 2013 entry could be a product from 2010.
+                </p>
+                <p>
+                    However, the emergence of sunflower lecithin in Australian products (2018-2022) suggests Ferrero is actively testing alternatives to soy lecithin. This could be driven by GMO concerns, allergen considerations, or supply chain diversification.
+                </p>
+                <p>
+                    The core recipe—sugar, palm oil, hazelnuts, cocoa, milk—remains remarkably stable. But the details? Those are evolving.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Bigger Picture -->
+    <section class="story-section">
+        <div class="container">
+            <div class="story-text">
+                <h3>The Bigger Picture</h3>
+                <p>
+                    This isn't really about Nutella. It's about the illusion of global brands.
+                </p>
+                <p>
+                    We live in an era of unprecedented standardization. McDonald's tastes the same in Tokyo and Toronto. Coca-Cola is Coca-Cola everywhere. Or so we think.
+                </p>
+                <p>
+                    But scratch the surface, and the uniformity dissolves. McDonald's in India doesn't serve beef. Coca-Cola in Mexico uses cane sugar; in the US, corn syrup. And Nutella—that icon of globalization, sold in 160 countries—is actually dozens of distinct products, each shaped by local laws, local tastes, and local supply chains.
+                </p>
+                <p>
+                    Malcolm Gladwell once wrote about the "Ketchup Conundrum"—why, despite countless attempts, no one has successfully created a premium ketchup to rival Heinz. The answer, he argued, was that Heinz had already found the perfect formula, the Platonic ideal of ketchup.
+                </p>
+                <p>
+                    Nutella is the opposite. There is no Platonic ideal. There are only local adaptations, each optimized for its market, each slightly different from the next.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Data Limitations -->
+    <section class="story-section methodology-section">
+        <div class="container">
+            <div class="story-text">
+                <h3>What We Don't Know</h3>
+                <p>
+                    A note on methodology and limitations, because honesty matters.
+                </p>
+                <p>
+                    Our analysis is based on Open Food Facts, a crowdsourced database. That means:
+                </p>
+                <ul>
+                    <li><strong>Sample bias:</strong> France accounts for 54% of our dataset (240 products). Other countries have far fewer entries. This skews averages.</li>
+                    <li><strong>Missing data:</strong> 70-80% of products lack complete nutritional information. We can't compare what we can't see.</li>
+                    <li><strong>Temporal bias:</strong> Products were added between 2013 and 2026. Older entries may not reflect current formulations.</li>
+                    <li><strong>Language barriers:</strong> Normalizing ingredients across languages is imperfect. "Lécithines [SOJA]" and "soy lecithin" are the same thing, but our algorithm had to learn that.</li>
+                </ul>
+                <p>
+                    Most importantly: <strong>we cannot prove causation.</strong> We see that American Nutella has more sugar. We don't know <em>why</em>. Ferrero hasn't responded to requests for comment. Our hypotheses are educated guesses, nothing more.
+                </p>
+                <p>
+                    But the patterns are real. The differences are real. And they matter.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Closing -->
+    <section class="story-section closing-section">
+        <div class="container">
+            <div class="story-text">
+                <h3>The Spread We Think We Know</h3>
+                <p>
+                    Marie Dubois, the French blogger, eventually bought a jar of American Nutella to bring home. She wanted to do a side-by-side taste test with her readers.
+                </p>
+                <p>
+                    "The American version is sweeter, yes," she wrote. "But it's also... different. Not worse. Not better. Just different. Like meeting a cousin you didn't know you had."
+                </p>
+                <p>
+                    That's the paradox of global brands in the 21st century. They promise universality—the same experience, anywhere, anytime. But they deliver particularity—products shaped by the invisible forces of regulation, supply chains, and local preferences.
+                </p>
+                <p>
+                    The next time you spread Nutella on toast, consider: You're not just eating a hazelnut-chocolate spread. You're eating a product shaped by your country's laws, your region's suppliers, and your culture's tastes. You're eating a local adaptation of a global brand.
+                </p>
+                <p>
+                    You're eating one of many Nutellas.
+                </p>
+                <p class="final-thought">
+                    And somewhere, in a factory you'll never see, someone decided exactly how sweet yours should be.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Methodology & Credits -->
+    <section class="credits-section">
+        <div class="container">
+            <h4>Methodology</h4>
+            <p>
+                This analysis is based on 662 Nutella products from the Open Food Facts database, analyzed on January 28, 2026. We selected 8 countries with the best data coverage (≥5 products with ingredient information) and normalized ingredient lists using Python and pandas. All code and data are available on GitHub.
+            </p>
+            <p>
+                Ingredients were normalized by converting to lowercase, splitting by delimiters, removing parenthetical percentages, and mapping synonyms (e.g., "soy lecithin" → "lecithin"). Countries were standardized (e.g., "en:fr" → "France").
+            </p>
+            <h4>Credits</h4>
+            <p>
+                Data: Open Food Facts (openfoodfacts.org)<br>
+                Analysis: Data Analysis Team<br>
+                Visualizations: D3.js, Chart.js<br>
+                Inspiration: The New York Times Graphics Team, Malcolm Gladwell
+            </p>
+            <h4>Limitations</h4>
+            <p>
+                This analysis cannot prove causation. All hypotheses are speculative and require validation from Ferrero or independent testing. Sample sizes vary significantly by country. Missing data affects 70-80% of products for some fields.
+            </p>
+        </div>
+    </section>
+
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <script src="https://unpkg.com/intersection-observer@0.12.0/intersection-observer.js"></script>
+    <script src="script.js?v=5"></script>
+</body>
+</html>

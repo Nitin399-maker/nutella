@@ -1,0 +1,116 @@
+{
+  "France": {
+    "unique": [
+      "amande.",
+      "wiertnicza - -",
+      "boudoir",
+      "\u0441\u0443\u0445\u043e\u0435 \u043e\u0431\u0435\u0437\u0436\u0438\u0440\u0435\u043d\u043d\u043e\u0435 \u043c\u043e\u043b\u043e\u043a\u043e",
+      "ar\u00f4me."
+    ],
+    "rare": [
+      "lactos\u00e9rum en poudre",
+      "\u00e9mulsifiant : l\u00e9cithine",
+      "lactoserum en poudre",
+      "huile v\u00e9g\u00e9tale",
+      "emulsifier"
+    ]
+  },
+  "United States": {
+    "unique": [
+      "sv emulsifier contains cocoa",
+      "riboflavin",
+      "niacin",
+      "wheat flour",
+      "an artificial flavor"
+    ],
+    "rare": [
+      "lecithin as emulsifier",
+      "undefined",
+      "whey",
+      "salt",
+      "sv emulsifier contains cocoa"
+    ]
+  },
+  "Germany": {
+    "unique": [
+      "weizenkleber",
+      "hasseln\u00f8dder / hasseln\u00f6tter",
+      "skummetm\u00e6lkspulver / skummj\u00f6lkspulver (8",
+      "soja",
+      "lean cocoa (7"
+    ],
+    "rare": [
+      "7 %)",
+      "4 %)",
+      "magermilch - pulver (8",
+      "haselnusse",
+      "vanilin."
+    ]
+  },
+  "Belgique": {
+    "unique": [
+      "juile de palme",
+      "lean cocoa 7",
+      "milk skimmed powder 8"
+    ],
+    "rare": [
+      "lactos\u00e9rum en poudre",
+      "huile v\u00e9g\u00e9tale",
+      "lactoserum en poudre",
+      "6%)",
+      "milk skimmed powder 8"
+    ]
+  },
+  "Canada": {
+    "unique": [
+      "ecithine de soja et/ou de tournesol",
+      "sel. est/etab.",
+      "soja.",
+      "ar\u00f4mes naturels caramel",
+      "gomme cellulose"
+    ],
+    "rare": [
+      "soja.",
+      "lait",
+      "whey powder",
+      "l\u00e9cithine de soja et/ou de tournesol",
+      "ecithine de soja et/ou de tournesol"
+    ]
+  },
+  "Spain": {
+    "unique": [],
+    "rare": []
+  },
+  "United Kingdom": {
+    "unique": [
+      "suitable for vegetarians",
+      "emulsifier: refer",
+      "suitable for vegetarians our sustainability per portion 15g: we are committed to a responsible sourcing of our ingredients",
+      "3%)",
+      "our sustainability per portion:"
+    ],
+    "rare": [
+      "gluten free",
+      "suitable for vegetarians",
+      "emulsifier: refer",
+      "suitable for vegetarians our sustainability per portion 15g: we are committed to a responsible sourcing of our ingredients",
+      "3%)"
+    ]
+  },
+  "Australia": {
+    "unique": [
+      "flavouring",
+      "sunflower)",
+      "flavours",
+      "4%) emulsifier",
+      "total cocoa solids: 7"
+    ],
+    "rare": [
+      "emulsifier",
+      "vegetable oil",
+      "flavouring",
+      "soy.",
+      "sunflower)"
+    ]
+  }
+}

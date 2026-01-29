@@ -1,0 +1,6 @@
+# Required packages for Nutella extraction pipeline
+# Note: pymongo includes bson, don't install standalone bson package
+pymongo>=4.6.0
+pandas>=2.0.0
+pyarrow>=14.0.0
+tqdm>=4.66.0
