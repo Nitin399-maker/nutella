@@ -1,4 +1,7 @@
 # 🍫 Nutella Extraction Pipeline
+
+> **This is a demo. It contains no confidential data/IP.**
+
 ## Open Food Facts MongoDB Dump → Clean Analytics Dataset
 
 This pipeline extracts Nutella spread products from a 68GB Open Food Facts MongoDB BSON dump and creates clean, analytics-ready datasets (CSV + Parquet).
